@@ -1,0 +1,6 @@
+{
+  "pluginType": "prove",
+  "id": "owasp-python-benchmark",
+  "name": "OWASP Python Benchmark Prove Agent",
+  "description": "Prove agent for the OWASP Benchmark Python Flask application. Analyzes source code to validate vulnerability findings using category-specific detection oracles."
+}

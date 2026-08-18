@@ -1,0 +1,4922 @@
+{
+  "BenchmarkTest00001.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00002.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00003.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00004.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00005.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00006.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00007.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00008.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00009.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00010.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00011.py": {
+    "vulnerability": "SQL Injection",
+    "cwe": 89
+  },
+  "BenchmarkTest00012.py": {
+    "vulnerability": "SQL Injection",
+    "cwe": 89
+  },
+  "BenchmarkTest00013.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00014.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00015.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00016.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00017.py": {
+    "vulnerability": "XML eXternal Entity Injection",
+    "cwe": 611
+  },
+  "BenchmarkTest00018.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00019.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00020.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00021.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00022.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00023.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00024.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00025.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00026.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00027.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00028.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00029.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00030.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00031.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00032.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00033.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00034.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00035.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00036.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00037.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00038.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00039.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00040.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00041.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00042.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00043.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00044.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00045.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00046.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00047.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00048.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00049.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00050.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00051.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00052.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00053.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00054.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00055.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00056.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00057.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00058.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00059.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00060.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00061.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00062.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00063.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00064.py": {
+    "vulnerability": "Insecure Cookie",
+    "cwe": 614
+  },
+  "BenchmarkTest00065.py": {
+    "vulnerability": "Insecure Cookie",
+    "cwe": 614
+  },
+  "BenchmarkTest00066.py": {
+    "vulnerability": "Insecure Cookie",
+    "cwe": 614
+  },
+  "BenchmarkTest00067.py": {
+    "vulnerability": "Unchecked Redirect",
+    "cwe": 601
+  },
+  "BenchmarkTest00068.py": {
+    "vulnerability": "Unchecked Redirect",
+    "cwe": 601
+  },
+  "BenchmarkTest00069.py": {
+    "vulnerability": "Unchecked Redirect",
+    "cwe": 601
+  },
+  "BenchmarkTest00070.py": {
+    "vulnerability": "Trust Boundary",
+    "cwe": 501
+  },
+  "BenchmarkTest00071.py": {
+    "vulnerability": "Trust Boundary",
+    "cwe": 501
+  },
+  "BenchmarkTest00072.py": {
+    "vulnerability": "Trust Boundary",
+    "cwe": 501
+  },
+  "BenchmarkTest00073.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00074.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00075.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00076.py": {
+    "vulnerability": "LDAP Injection",
+    "cwe": 90
+  },
+  "BenchmarkTest00077.py": {
+    "vulnerability": "LDAP Injection",
+    "cwe": 90
+  },
+  "BenchmarkTest00078.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest00079.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest00080.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest00081.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest00082.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00083.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00084.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00085.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00086.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00087.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00088.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00089.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00090.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00091.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00092.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00093.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00094.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00095.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00096.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00097.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00098.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00099.py": {
+    "vulnerability": "SQL Injection",
+    "cwe": 89
+  },
+  "BenchmarkTest00100.py": {
+    "vulnerability": "SQL Injection",
+    "cwe": 89
+  },
+  "BenchmarkTest00101.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00102.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00103.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00104.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00105.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00106.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00107.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00108.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00109.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00110.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00111.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00112.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00113.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00114.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00115.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00116.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00117.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00118.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00119.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00120.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00121.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00122.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00123.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00124.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00125.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00126.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00127.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00128.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00129.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00130.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00131.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00132.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00133.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00134.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00135.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00136.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00137.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00138.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00139.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00140.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00141.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00142.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00143.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00144.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00145.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00146.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00147.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00148.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00149.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00150.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00151.py": {
+    "vulnerability": "Unchecked Redirect",
+    "cwe": 601
+  },
+  "BenchmarkTest00152.py": {
+    "vulnerability": "Trust Boundary",
+    "cwe": 501
+  },
+  "BenchmarkTest00153.py": {
+    "vulnerability": "Trust Boundary",
+    "cwe": 501
+  },
+  "BenchmarkTest00154.py": {
+    "vulnerability": "Trust Boundary",
+    "cwe": 501
+  },
+  "BenchmarkTest00155.py": {
+    "vulnerability": "Trust Boundary",
+    "cwe": 501
+  },
+  "BenchmarkTest00156.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00157.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00158.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00159.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00160.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00161.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00162.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00163.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00164.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest00165.py": {
+    "vulnerability": "Command Injection",
+    "cwe": 78
+  },
+  "BenchmarkTest00166.py": {
+    "vulnerability": "Command Injection",
+    "cwe": 78
+  },
+  "BenchmarkTest00167.py": {
+    "vulnerability": "Command Injection",
+    "cwe": 78
+  },
+  "BenchmarkTest00168.py": {
+    "vulnerability": "Command Injection",
+    "cwe": 78
+  },
+  "BenchmarkTest00169.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00170.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00171.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00172.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00173.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00174.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00175.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00176.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00177.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00178.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00179.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00180.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00181.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00182.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00183.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00184.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00185.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00186.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00187.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00188.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00189.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00190.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00191.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00192.py": {
+    "vulnerability": "SQL Injection",
+    "cwe": 89
+  },
+  "BenchmarkTest00193.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00194.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00195.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00196.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00197.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00198.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00199.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00200.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00201.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00202.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00203.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00204.py": {
+    "vulnerability": "XML eXternal Entity Injection",
+    "cwe": 611
+  },
+  "BenchmarkTest00205.py": {
+    "vulnerability": "XML eXternal Entity Injection",
+    "cwe": 611
+  },
+  "BenchmarkTest00206.py": {
+    "vulnerability": "XML eXternal Entity Injection",
+    "cwe": 611
+  },
+  "BenchmarkTest00207.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00208.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00209.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00210.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00211.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00212.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00213.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00214.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00215.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00216.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00217.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00218.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00219.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00220.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00221.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00222.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00223.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00224.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00225.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00226.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00227.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00228.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00229.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00230.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00231.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00232.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00233.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00234.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00235.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00236.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00237.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00238.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00239.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00240.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00241.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00242.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00243.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00244.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00245.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00246.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00247.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00248.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00249.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00250.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00251.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00252.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00253.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00254.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00255.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00256.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00257.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00258.py": {
+    "vulnerability": "Unchecked Redirect",
+    "cwe": 601
+  },
+  "BenchmarkTest00259.py": {
+    "vulnerability": "Unchecked Redirect",
+    "cwe": 601
+  },
+  "BenchmarkTest00260.py": {
+    "vulnerability": "Trust Boundary",
+    "cwe": 501
+  },
+  "BenchmarkTest00261.py": {
+    "vulnerability": "Trust Boundary",
+    "cwe": 501
+  },
+  "BenchmarkTest00262.py": {
+    "vulnerability": "Trust Boundary",
+    "cwe": 501
+  },
+  "BenchmarkTest00263.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00264.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00265.py": {
+    "vulnerability": "LDAP Injection",
+    "cwe": 90
+  },
+  "BenchmarkTest00266.py": {
+    "vulnerability": "LDAP Injection",
+    "cwe": 90
+  },
+  "BenchmarkTest00267.py": {
+    "vulnerability": "Command Injection",
+    "cwe": 78
+  },
+  "BenchmarkTest00268.py": {
+    "vulnerability": "Command Injection",
+    "cwe": 78
+  },
+  "BenchmarkTest00269.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest00270.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest00271.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest00272.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00273.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00274.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00275.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00276.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00277.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00278.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00279.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00280.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00281.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00282.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00283.py": {
+    "vulnerability": "SQL Injection",
+    "cwe": 89
+  },
+  "BenchmarkTest00284.py": {
+    "vulnerability": "SQL Injection",
+    "cwe": 89
+  },
+  "BenchmarkTest00285.py": {
+    "vulnerability": "SQL Injection",
+    "cwe": 89
+  },
+  "BenchmarkTest00286.py": {
+    "vulnerability": "SQL Injection",
+    "cwe": 89
+  },
+  "BenchmarkTest00287.py": {
+    "vulnerability": "SQL Injection",
+    "cwe": 89
+  },
+  "BenchmarkTest00288.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00289.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00290.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00291.py": {
+    "vulnerability": "XML eXternal Entity Injection",
+    "cwe": 611
+  },
+  "BenchmarkTest00292.py": {
+    "vulnerability": "XML eXternal Entity Injection",
+    "cwe": 611
+  },
+  "BenchmarkTest00293.py": {
+    "vulnerability": "XML eXternal Entity Injection",
+    "cwe": 611
+  },
+  "BenchmarkTest00294.py": {
+    "vulnerability": "XML eXternal Entity Injection",
+    "cwe": 611
+  },
+  "BenchmarkTest00295.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00296.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00297.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00298.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00299.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00300.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00301.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00302.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00303.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00304.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00305.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00306.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00307.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00308.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00309.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00310.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00311.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00312.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00313.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00314.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00315.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00316.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00317.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00318.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00319.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00320.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00321.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00322.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00323.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00324.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00325.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00326.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00327.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00328.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00329.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00330.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00331.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00332.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00333.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00334.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00335.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00336.py": {
+    "vulnerability": "Insecure Cookie",
+    "cwe": 614
+  },
+  "BenchmarkTest00337.py": {
+    "vulnerability": "Insecure Cookie",
+    "cwe": 614
+  },
+  "BenchmarkTest00338.py": {
+    "vulnerability": "Trust Boundary",
+    "cwe": 501
+  },
+  "BenchmarkTest00339.py": {
+    "vulnerability": "Trust Boundary",
+    "cwe": 501
+  },
+  "BenchmarkTest00340.py": {
+    "vulnerability": "Trust Boundary",
+    "cwe": 501
+  },
+  "BenchmarkTest00341.py": {
+    "vulnerability": "Trust Boundary",
+    "cwe": 501
+  },
+  "BenchmarkTest00342.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00343.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00344.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00345.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00346.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00347.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00348.py": {
+    "vulnerability": "LDAP Injection",
+    "cwe": 90
+  },
+  "BenchmarkTest00349.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest00350.py": {
+    "vulnerability": "Command Injection",
+    "cwe": 78
+  },
+  "BenchmarkTest00351.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00352.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00353.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00354.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00355.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00356.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00357.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00358.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00359.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00360.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00361.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00362.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00363.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00364.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00365.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00366.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00367.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00368.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00369.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00370.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00371.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00372.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00373.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00374.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00375.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00376.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00377.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00378.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00379.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00380.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00381.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00382.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00383.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00384.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00385.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00386.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00387.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00388.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00389.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00390.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00391.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00392.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00393.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00394.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00395.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00396.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00397.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00398.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00399.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00400.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00401.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00402.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00403.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00404.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00405.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00406.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00407.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00408.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00409.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00410.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00411.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00412.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00413.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00414.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00415.py": {
+    "vulnerability": "Insecure Cookie",
+    "cwe": 614
+  },
+  "BenchmarkTest00416.py": {
+    "vulnerability": "Insecure Cookie",
+    "cwe": 614
+  },
+  "BenchmarkTest00417.py": {
+    "vulnerability": "Unchecked Redirect",
+    "cwe": 601
+  },
+  "BenchmarkTest00418.py": {
+    "vulnerability": "Unchecked Redirect",
+    "cwe": 601
+  },
+  "BenchmarkTest00419.py": {
+    "vulnerability": "Unchecked Redirect",
+    "cwe": 601
+  },
+  "BenchmarkTest00420.py": {
+    "vulnerability": "Unchecked Redirect",
+    "cwe": 601
+  },
+  "BenchmarkTest00421.py": {
+    "vulnerability": "Trust Boundary",
+    "cwe": 501
+  },
+  "BenchmarkTest00422.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00423.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00424.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00425.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00426.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00427.py": {
+    "vulnerability": "LDAP Injection",
+    "cwe": 90
+  },
+  "BenchmarkTest00428.py": {
+    "vulnerability": "LDAP Injection",
+    "cwe": 90
+  },
+  "BenchmarkTest00429.py": {
+    "vulnerability": "LDAP Injection",
+    "cwe": 90
+  },
+  "BenchmarkTest00430.py": {
+    "vulnerability": "LDAP Injection",
+    "cwe": 90
+  },
+  "BenchmarkTest00431.py": {
+    "vulnerability": "Command Injection",
+    "cwe": 78
+  },
+  "BenchmarkTest00432.py": {
+    "vulnerability": "Command Injection",
+    "cwe": 78
+  },
+  "BenchmarkTest00433.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest00434.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest00435.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest00436.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00437.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00438.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00439.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00440.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00441.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00442.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00443.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00444.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00445.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00446.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00447.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00448.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00449.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00450.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00451.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00452.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00453.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00454.py": {
+    "vulnerability": "SQL Injection",
+    "cwe": 89
+  },
+  "BenchmarkTest00455.py": {
+    "vulnerability": "SQL Injection",
+    "cwe": 89
+  },
+  "BenchmarkTest00456.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00457.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00458.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00459.py": {
+    "vulnerability": "XML eXternal Entity Injection",
+    "cwe": 611
+  },
+  "BenchmarkTest00460.py": {
+    "vulnerability": "XML eXternal Entity Injection",
+    "cwe": 611
+  },
+  "BenchmarkTest00461.py": {
+    "vulnerability": "XML eXternal Entity Injection",
+    "cwe": 611
+  },
+  "BenchmarkTest00462.py": {
+    "vulnerability": "XML eXternal Entity Injection",
+    "cwe": 611
+  },
+  "BenchmarkTest00463.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00464.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00465.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00466.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00467.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00468.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00469.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00470.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00471.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00472.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00473.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00474.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00475.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00476.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00477.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00478.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00479.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00480.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00481.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00482.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00483.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00484.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00485.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00486.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00487.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00488.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00489.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00490.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00491.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00492.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00493.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00494.py": {
+    "vulnerability": "Insecure Cookie",
+    "cwe": 614
+  },
+  "BenchmarkTest00495.py": {
+    "vulnerability": "Unchecked Redirect",
+    "cwe": 601
+  },
+  "BenchmarkTest00496.py": {
+    "vulnerability": "Unchecked Redirect",
+    "cwe": 601
+  },
+  "BenchmarkTest00497.py": {
+    "vulnerability": "Trust Boundary",
+    "cwe": 501
+  },
+  "BenchmarkTest00498.py": {
+    "vulnerability": "Trust Boundary",
+    "cwe": 501
+  },
+  "BenchmarkTest00499.py": {
+    "vulnerability": "Trust Boundary",
+    "cwe": 501
+  },
+  "BenchmarkTest00500.py": {
+    "vulnerability": "Trust Boundary",
+    "cwe": 501
+  },
+  "BenchmarkTest00501.py": {
+    "vulnerability": "Trust Boundary",
+    "cwe": 501
+  },
+  "BenchmarkTest00502.py": {
+    "vulnerability": "Trust Boundary",
+    "cwe": 501
+  },
+  "BenchmarkTest00503.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00504.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00505.py": {
+    "vulnerability": "LDAP Injection",
+    "cwe": 90
+  },
+  "BenchmarkTest00506.py": {
+    "vulnerability": "LDAP Injection",
+    "cwe": 90
+  },
+  "BenchmarkTest00507.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest00508.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest00509.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest00510.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest00511.py": {
+    "vulnerability": "Command Injection",
+    "cwe": 78
+  },
+  "BenchmarkTest00512.py": {
+    "vulnerability": "Command Injection",
+    "cwe": 78
+  },
+  "BenchmarkTest00513.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest00514.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest00515.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00516.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00517.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00518.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00519.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00520.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00521.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00522.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00523.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00524.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00525.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00526.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00527.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00528.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00529.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00530.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00531.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00532.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00533.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00534.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00535.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00536.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00537.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00538.py": {
+    "vulnerability": "XML eXternal Entity Injection",
+    "cwe": 611
+  },
+  "BenchmarkTest00539.py": {
+    "vulnerability": "XML eXternal Entity Injection",
+    "cwe": 611
+  },
+  "BenchmarkTest00540.py": {
+    "vulnerability": "XML eXternal Entity Injection",
+    "cwe": 611
+  },
+  "BenchmarkTest00541.py": {
+    "vulnerability": "XML eXternal Entity Injection",
+    "cwe": 611
+  },
+  "BenchmarkTest00542.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00543.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00544.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00545.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00546.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00547.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00548.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00549.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00550.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00551.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00552.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00553.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00554.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00555.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00556.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00557.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00558.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00559.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00560.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00561.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00562.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00563.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00564.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00565.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00566.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00567.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00568.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00569.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00570.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00571.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00572.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00573.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00574.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00575.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00576.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00577.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00578.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00579.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00580.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00581.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00582.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00583.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00584.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00585.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00586.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00587.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00588.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00589.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00590.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00591.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00592.py": {
+    "vulnerability": "Insecure Cookie",
+    "cwe": 614
+  },
+  "BenchmarkTest00593.py": {
+    "vulnerability": "Insecure Cookie",
+    "cwe": 614
+  },
+  "BenchmarkTest00594.py": {
+    "vulnerability": "Insecure Cookie",
+    "cwe": 614
+  },
+  "BenchmarkTest00595.py": {
+    "vulnerability": "Insecure Cookie",
+    "cwe": 614
+  },
+  "BenchmarkTest00596.py": {
+    "vulnerability": "Unchecked Redirect",
+    "cwe": 601
+  },
+  "BenchmarkTest00597.py": {
+    "vulnerability": "Unchecked Redirect",
+    "cwe": 601
+  },
+  "BenchmarkTest00598.py": {
+    "vulnerability": "Unchecked Redirect",
+    "cwe": 601
+  },
+  "BenchmarkTest00599.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00600.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00601.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00602.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00603.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00604.py": {
+    "vulnerability": "LDAP Injection",
+    "cwe": 90
+  },
+  "BenchmarkTest00605.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest00606.py": {
+    "vulnerability": "Command Injection",
+    "cwe": 78
+  },
+  "BenchmarkTest00607.py": {
+    "vulnerability": "Command Injection",
+    "cwe": 78
+  },
+  "BenchmarkTest00608.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest00609.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest00610.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00611.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00612.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00613.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00614.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00615.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00616.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00617.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00618.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00619.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00620.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00621.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00622.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00623.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00624.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00625.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00626.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00627.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00628.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00629.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00630.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00631.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00632.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00633.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00634.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00635.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00636.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00637.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00638.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00639.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00640.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00641.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00642.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00643.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00644.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00645.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00646.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00647.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00648.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00649.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00650.py": {
+    "vulnerability": "Insecure Cookie",
+    "cwe": 614
+  },
+  "BenchmarkTest00651.py": {
+    "vulnerability": "Insecure Cookie",
+    "cwe": 614
+  },
+  "BenchmarkTest00652.py": {
+    "vulnerability": "Insecure Cookie",
+    "cwe": 614
+  },
+  "BenchmarkTest00653.py": {
+    "vulnerability": "Insecure Cookie",
+    "cwe": 614
+  },
+  "BenchmarkTest00654.py": {
+    "vulnerability": "Unchecked Redirect",
+    "cwe": 601
+  },
+  "BenchmarkTest00655.py": {
+    "vulnerability": "Unchecked Redirect",
+    "cwe": 601
+  },
+  "BenchmarkTest00656.py": {
+    "vulnerability": "Trust Boundary",
+    "cwe": 501
+  },
+  "BenchmarkTest00657.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest00658.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest00659.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest00660.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest00661.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00662.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00663.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00664.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00665.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00666.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00667.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00668.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00669.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00670.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00671.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00672.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00673.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00674.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00675.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00676.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00677.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00678.py": {
+    "vulnerability": "XML eXternal Entity Injection",
+    "cwe": 611
+  },
+  "BenchmarkTest00679.py": {
+    "vulnerability": "XML eXternal Entity Injection",
+    "cwe": 611
+  },
+  "BenchmarkTest00680.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00681.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00682.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00683.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00684.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00685.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00686.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00687.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00688.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00689.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00690.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00691.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00692.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00693.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00694.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00695.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00696.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00697.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00698.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00699.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00700.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00701.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00702.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00703.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00704.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00705.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00706.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00707.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00708.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00709.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00710.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00711.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00712.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00713.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00714.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00715.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00716.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00717.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00718.py": {
+    "vulnerability": "Insecure Cookie",
+    "cwe": 614
+  },
+  "BenchmarkTest00719.py": {
+    "vulnerability": "Insecure Cookie",
+    "cwe": 614
+  },
+  "BenchmarkTest00720.py": {
+    "vulnerability": "Insecure Cookie",
+    "cwe": 614
+  },
+  "BenchmarkTest00721.py": {
+    "vulnerability": "Insecure Cookie",
+    "cwe": 614
+  },
+  "BenchmarkTest00722.py": {
+    "vulnerability": "Unchecked Redirect",
+    "cwe": 601
+  },
+  "BenchmarkTest00723.py": {
+    "vulnerability": "Unchecked Redirect",
+    "cwe": 601
+  },
+  "BenchmarkTest00724.py": {
+    "vulnerability": "Unchecked Redirect",
+    "cwe": 601
+  },
+  "BenchmarkTest00725.py": {
+    "vulnerability": "Trust Boundary",
+    "cwe": 501
+  },
+  "BenchmarkTest00726.py": {
+    "vulnerability": "Trust Boundary",
+    "cwe": 501
+  },
+  "BenchmarkTest00727.py": {
+    "vulnerability": "Trust Boundary",
+    "cwe": 501
+  },
+  "BenchmarkTest00728.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00729.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00730.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00731.py": {
+    "vulnerability": "LDAP Injection",
+    "cwe": 90
+  },
+  "BenchmarkTest00732.py": {
+    "vulnerability": "LDAP Injection",
+    "cwe": 90
+  },
+  "BenchmarkTest00733.py": {
+    "vulnerability": "LDAP Injection",
+    "cwe": 90
+  },
+  "BenchmarkTest00734.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest00735.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest00736.py": {
+    "vulnerability": "Command Injection",
+    "cwe": 78
+  },
+  "BenchmarkTest00737.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00738.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00739.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00740.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00741.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00742.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00743.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00744.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00745.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00746.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00747.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00748.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00749.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00750.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00751.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00752.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00753.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00754.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00755.py": {
+    "vulnerability": "SQL Injection",
+    "cwe": 89
+  },
+  "BenchmarkTest00756.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00757.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00758.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00759.py": {
+    "vulnerability": "XML eXternal Entity Injection",
+    "cwe": 611
+  },
+  "BenchmarkTest00760.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00761.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00762.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00763.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00764.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00765.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00766.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00767.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00768.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00769.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00770.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00771.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00772.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00773.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00774.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00775.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00776.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00777.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00778.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00779.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00780.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00781.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00782.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00783.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00784.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00785.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00786.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00787.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00788.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00789.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00790.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00791.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00792.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00793.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00794.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00795.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00796.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00797.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00798.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00799.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00800.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00801.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00802.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00803.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00804.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00805.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00806.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00807.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00808.py": {
+    "vulnerability": "Insecure Cookie",
+    "cwe": 614
+  },
+  "BenchmarkTest00809.py": {
+    "vulnerability": "Insecure Cookie",
+    "cwe": 614
+  },
+  "BenchmarkTest00810.py": {
+    "vulnerability": "Insecure Cookie",
+    "cwe": 614
+  },
+  "BenchmarkTest00811.py": {
+    "vulnerability": "Insecure Cookie",
+    "cwe": 614
+  },
+  "BenchmarkTest00812.py": {
+    "vulnerability": "Insecure Cookie",
+    "cwe": 614
+  },
+  "BenchmarkTest00813.py": {
+    "vulnerability": "Insecure Cookie",
+    "cwe": 614
+  },
+  "BenchmarkTest00814.py": {
+    "vulnerability": "Unchecked Redirect",
+    "cwe": 601
+  },
+  "BenchmarkTest00815.py": {
+    "vulnerability": "Unchecked Redirect",
+    "cwe": 601
+  },
+  "BenchmarkTest00816.py": {
+    "vulnerability": "Unchecked Redirect",
+    "cwe": 601
+  },
+  "BenchmarkTest00817.py": {
+    "vulnerability": "Trust Boundary",
+    "cwe": 501
+  },
+  "BenchmarkTest00818.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00819.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00820.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00821.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00822.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00823.py": {
+    "vulnerability": "LDAP Injection",
+    "cwe": 90
+  },
+  "BenchmarkTest00824.py": {
+    "vulnerability": "LDAP Injection",
+    "cwe": 90
+  },
+  "BenchmarkTest00825.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest00826.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest00827.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest00828.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest00829.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00830.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00831.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00832.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00833.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00834.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00835.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00836.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00837.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00838.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00839.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00840.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00841.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00842.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00843.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00844.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00845.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00846.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00847.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00848.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00849.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00850.py": {
+    "vulnerability": "XML eXternal Entity Injection",
+    "cwe": 611
+  },
+  "BenchmarkTest00851.py": {
+    "vulnerability": "XML eXternal Entity Injection",
+    "cwe": 611
+  },
+  "BenchmarkTest00852.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00853.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00854.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00855.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00856.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00857.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00858.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00859.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00860.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00861.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00862.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00863.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00864.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00865.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00866.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00867.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00868.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00869.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00870.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00871.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00872.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00873.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00874.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00875.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00876.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00877.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00878.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00879.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00880.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00881.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00882.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00883.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00884.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00885.py": {
+    "vulnerability": "Insecure Cookie",
+    "cwe": 614
+  },
+  "BenchmarkTest00886.py": {
+    "vulnerability": "Insecure Cookie",
+    "cwe": 614
+  },
+  "BenchmarkTest00887.py": {
+    "vulnerability": "Trust Boundary",
+    "cwe": 501
+  },
+  "BenchmarkTest00888.py": {
+    "vulnerability": "Trust Boundary",
+    "cwe": 501
+  },
+  "BenchmarkTest00889.py": {
+    "vulnerability": "Trust Boundary",
+    "cwe": 501
+  },
+  "BenchmarkTest00890.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00891.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00892.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00893.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00894.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00895.py": {
+    "vulnerability": "LDAP Injection",
+    "cwe": 90
+  },
+  "BenchmarkTest00896.py": {
+    "vulnerability": "LDAP Injection",
+    "cwe": 90
+  },
+  "BenchmarkTest00897.py": {
+    "vulnerability": "LDAP Injection",
+    "cwe": 90
+  },
+  "BenchmarkTest00898.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest00899.py": {
+    "vulnerability": "Command Injection",
+    "cwe": 78
+  },
+  "BenchmarkTest00900.py": {
+    "vulnerability": "Command Injection",
+    "cwe": 78
+  },
+  "BenchmarkTest00901.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest00902.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest00903.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest00904.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest00905.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00906.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00907.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00908.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00909.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00910.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00911.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00912.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00913.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00914.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00915.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00916.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00917.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00918.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00919.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00920.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00921.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00922.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest00923.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00924.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00925.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00926.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest00927.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00928.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00929.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00930.py": {
+    "vulnerability": "XML eXternal Entity Injection",
+    "cwe": 611
+  },
+  "BenchmarkTest00931.py": {
+    "vulnerability": "XML eXternal Entity Injection",
+    "cwe": 611
+  },
+  "BenchmarkTest00932.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00933.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00934.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00935.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00936.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00937.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00938.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00939.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00940.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00941.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00942.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00943.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00944.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest00945.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00946.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00947.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00948.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00949.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00950.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00951.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00952.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00953.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00954.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00955.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00956.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00957.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00958.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00959.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00960.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00961.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00962.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00963.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00964.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00965.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00966.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00967.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00968.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00969.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00970.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00971.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00972.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest00973.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00974.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00975.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00976.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00977.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00978.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00979.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest00980.py": {
+    "vulnerability": "Insecure Cookie",
+    "cwe": 614
+  },
+  "BenchmarkTest00981.py": {
+    "vulnerability": "Insecure Cookie",
+    "cwe": 614
+  },
+  "BenchmarkTest00982.py": {
+    "vulnerability": "Unchecked Redirect",
+    "cwe": 601
+  },
+  "BenchmarkTest00983.py": {
+    "vulnerability": "Unchecked Redirect",
+    "cwe": 601
+  },
+  "BenchmarkTest00984.py": {
+    "vulnerability": "Trust Boundary",
+    "cwe": 501
+  },
+  "BenchmarkTest00985.py": {
+    "vulnerability": "Trust Boundary",
+    "cwe": 501
+  },
+  "BenchmarkTest00986.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00987.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00988.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00989.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest00990.py": {
+    "vulnerability": "LDAP Injection",
+    "cwe": 90
+  },
+  "BenchmarkTest00991.py": {
+    "vulnerability": "LDAP Injection",
+    "cwe": 90
+  },
+  "BenchmarkTest00992.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest00993.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest00994.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest00995.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest00996.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest00997.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest00998.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest00999.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest01000.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest01001.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest01002.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest01003.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest01004.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest01005.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest01006.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest01007.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest01008.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest01009.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest01010.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest01011.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest01012.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest01013.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest01014.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest01015.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest01016.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest01017.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest01018.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest01019.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest01020.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest01021.py": {
+    "vulnerability": "SQL Injection",
+    "cwe": 89
+  },
+  "BenchmarkTest01022.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest01023.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest01024.py": {
+    "vulnerability": "XML eXternal Entity Injection",
+    "cwe": 611
+  },
+  "BenchmarkTest01025.py": {
+    "vulnerability": "XML eXternal Entity Injection",
+    "cwe": 611
+  },
+  "BenchmarkTest01026.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest01027.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest01028.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest01029.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest01030.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest01031.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest01032.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest01033.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest01034.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest01035.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest01036.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest01037.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest01038.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest01039.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest01040.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01041.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01042.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01043.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01044.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01045.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01046.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01047.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01048.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01049.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01050.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01051.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01052.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01053.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01054.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01055.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01056.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01057.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01058.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01059.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01060.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01061.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01062.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01063.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01064.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01065.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01066.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01067.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01068.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01069.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01070.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest01071.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest01072.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest01073.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest01074.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest01075.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest01076.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest01077.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest01078.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest01079.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest01080.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest01081.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest01082.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest01083.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest01084.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest01085.py": {
+    "vulnerability": "Insecure Cookie",
+    "cwe": 614
+  },
+  "BenchmarkTest01086.py": {
+    "vulnerability": "Insecure Cookie",
+    "cwe": 614
+  },
+  "BenchmarkTest01087.py": {
+    "vulnerability": "Insecure Cookie",
+    "cwe": 614
+  },
+  "BenchmarkTest01088.py": {
+    "vulnerability": "Insecure Cookie",
+    "cwe": 614
+  },
+  "BenchmarkTest01089.py": {
+    "vulnerability": "Insecure Cookie",
+    "cwe": 614
+  },
+  "BenchmarkTest01090.py": {
+    "vulnerability": "Insecure Cookie",
+    "cwe": 614
+  },
+  "BenchmarkTest01091.py": {
+    "vulnerability": "Unchecked Redirect",
+    "cwe": 601
+  },
+  "BenchmarkTest01092.py": {
+    "vulnerability": "Trust Boundary",
+    "cwe": 501
+  },
+  "BenchmarkTest01093.py": {
+    "vulnerability": "Trust Boundary",
+    "cwe": 501
+  },
+  "BenchmarkTest01094.py": {
+    "vulnerability": "Trust Boundary",
+    "cwe": 501
+  },
+  "BenchmarkTest01095.py": {
+    "vulnerability": "LDAP Injection",
+    "cwe": 90
+  },
+  "BenchmarkTest01096.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest01097.py": {
+    "vulnerability": "Command Injection",
+    "cwe": 78
+  },
+  "BenchmarkTest01098.py": {
+    "vulnerability": "Command Injection",
+    "cwe": 78
+  },
+  "BenchmarkTest01099.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest01100.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest01101.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest01102.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest01103.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest01104.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest01105.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest01106.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest01107.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest01108.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest01109.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest01110.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest01111.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest01112.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest01113.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest01114.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest01115.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest01116.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest01117.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest01118.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest01119.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest01120.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest01121.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest01122.py": {
+    "vulnerability": "XML eXternal Entity Injection",
+    "cwe": 611
+  },
+  "BenchmarkTest01123.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest01124.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest01125.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest01126.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01127.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01128.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01129.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01130.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01131.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01132.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01133.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01134.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01135.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01136.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01137.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01138.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01139.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01140.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01141.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01142.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01143.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01144.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01145.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest01146.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest01147.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest01148.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest01149.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest01150.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest01151.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest01152.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest01153.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest01154.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest01155.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest01156.py": {
+    "vulnerability": "Unchecked Redirect",
+    "cwe": 601
+  },
+  "BenchmarkTest01157.py": {
+    "vulnerability": "Unchecked Redirect",
+    "cwe": 601
+  },
+  "BenchmarkTest01158.py": {
+    "vulnerability": "Unchecked Redirect",
+    "cwe": 601
+  },
+  "BenchmarkTest01159.py": {
+    "vulnerability": "Unchecked Redirect",
+    "cwe": 601
+  },
+  "BenchmarkTest01160.py": {
+    "vulnerability": "Unchecked Redirect",
+    "cwe": 601
+  },
+  "BenchmarkTest01161.py": {
+    "vulnerability": "Trust Boundary",
+    "cwe": 501
+  },
+  "BenchmarkTest01162.py": {
+    "vulnerability": "Trust Boundary",
+    "cwe": 501
+  },
+  "BenchmarkTest01163.py": {
+    "vulnerability": "Trust Boundary",
+    "cwe": 501
+  },
+  "BenchmarkTest01164.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest01165.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest01166.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest01167.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest01168.py": {
+    "vulnerability": "LDAP Injection",
+    "cwe": 90
+  },
+  "BenchmarkTest01169.py": {
+    "vulnerability": "LDAP Injection",
+    "cwe": 90
+  },
+  "BenchmarkTest01170.py": {
+    "vulnerability": "LDAP Injection",
+    "cwe": 90
+  },
+  "BenchmarkTest01171.py": {
+    "vulnerability": "LDAP Injection",
+    "cwe": 90
+  },
+  "BenchmarkTest01172.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest01173.py": {
+    "vulnerability": "Command Injection",
+    "cwe": 78
+  },
+  "BenchmarkTest01174.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest01175.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest01176.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01177.py": {
+    "vulnerability": "Insecure Cookie",
+    "cwe": 614
+  },
+  "BenchmarkTest01178.py": {
+    "vulnerability": "Unchecked Redirect",
+    "cwe": 601
+  },
+  "BenchmarkTest01179.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest01180.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest01181.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest01182.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest01183.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest01184.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest01185.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01186.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01187.py": {
+    "vulnerability": "Insecure Cookie",
+    "cwe": 614
+  },
+  "BenchmarkTest01188.py": {
+    "vulnerability": "Code Injection",
+    "cwe": 94
+  },
+  "BenchmarkTest01189.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01190.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest01191.py": {
+    "vulnerability": "Command Injection",
+    "cwe": 78
+  },
+  "BenchmarkTest01192.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest01193.py": {
+    "vulnerability": "LDAP Injection",
+    "cwe": 90
+  },
+  "BenchmarkTest01194.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01195.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest01196.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest01197.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest01198.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest01199.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01200.py": {
+    "vulnerability": "LDAP Injection",
+    "cwe": 90
+  },
+  "BenchmarkTest01201.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest01202.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest01203.py": {
+    "vulnerability": "SQL Injection",
+    "cwe": 89
+  },
+  "BenchmarkTest01204.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest01205.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01206.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest01207.py": {
+    "vulnerability": "Insecure Cookie",
+    "cwe": 614
+  },
+  "BenchmarkTest01208.py": {
+    "vulnerability": "Unchecked Redirect",
+    "cwe": 601
+  },
+  "BenchmarkTest01209.py": {
+    "vulnerability": "Unchecked Redirect",
+    "cwe": 601
+  },
+  "BenchmarkTest01210.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest01211.py": {
+    "vulnerability": "XML eXternal Entity Injection",
+    "cwe": 611
+  },
+  "BenchmarkTest01212.py": {
+    "vulnerability": "XML eXternal Entity Injection",
+    "cwe": 611
+  },
+  "BenchmarkTest01213.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest01214.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest01215.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01216.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest01217.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest01218.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest01219.py": {
+    "vulnerability": "Weak Randomness",
+    "cwe": 330
+  },
+  "BenchmarkTest01220.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest01221.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest01222.py": {
+    "vulnerability": "Path Traversal",
+    "cwe": 22
+  },
+  "BenchmarkTest01223.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest01224.py": {
+    "vulnerability": "XSS (Cross-Site Scripting)",
+    "cwe": 79
+  },
+  "BenchmarkTest01225.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest01226.py": {
+    "vulnerability": "XPath Injection",
+    "cwe": 643
+  },
+  "BenchmarkTest01227.py": {
+    "vulnerability": "Weak Hashing Algorithm",
+    "cwe": 328
+  },
+  "BenchmarkTest01228.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  },
+  "BenchmarkTest01229.py": {
+    "vulnerability": "SQL Injection",
+    "cwe": 89
+  },
+  "BenchmarkTest01230.py": {
+    "vulnerability": "Insecure Deserialization",
+    "cwe": 502
+  }
+}

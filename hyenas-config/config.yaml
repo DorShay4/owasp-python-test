@@ -1,0 +1,7 @@
+scan-stage:
+  ignore-ranks: true
+
+prove-stage:
+  default:
+    enabled-agents:
+      - owasp-python-benchmark

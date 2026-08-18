@@ -1,0 +1,5 @@
+inventory:
+- source: ServiceTree
+  items:
+  - id: 45b06eda-774a-4f24-bbbb-6a7d97586ce6
+  isProduction: false
