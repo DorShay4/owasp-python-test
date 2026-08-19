@@ -119,6 +119,17 @@ const FLASK_PORT = 7777;
 const FLASK_STARTUP_WAIT_MS = 5_000;
 const FLASK_STARTUP_TIMEOUT_MS = 30_000;
 const POC_TIMEOUT_MS = 60_000;
+const CONTAINER_NAME_PREFIX = 'hyenas-owasp-prove-';
+
+function buildContainerName(contentHash: string): string {
+  const hashPrefix = contentHash.slice(0, 12);
+
+  if (!/^[a-f0-9]{12}$/i.test(hashPrefix)) {
+    throw new Error(`Invalid content hash prefix for container name: ${hashPrefix}`);
+  }
+
+  return `${CONTAINER_NAME_PREFIX}${hashPrefix.toLowerCase()}`;
+}
 
 const DOCKERFILE_CONTENT = `
 FROM python:3.12-slim
@@ -346,7 +357,15 @@ const agent: ProveAgentModule = {
     const { run } = session;
     const { helpers } = run;
     const hash = ctx.finding.content_hash;
-    const containerName = `hyenas-owasp-prove-${hash.slice(0, 12)}`;
+    let containerName: string;
+
+    try {
+      containerName = buildContainerName(hash);
+    } catch (error) {
+      const message = error instanceof Error ? error.message : 'Invalid content hash prefix for container name';
+      helpers.log('error', message, { contentHash: hash });
+      return { verdict: 'SUSPECT', evidence_files: [] };
+    }
 
     helpers.log('info', `Starting Flask app for finding ${hash}`, { containerName });
 
